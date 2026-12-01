@@ -446,7 +446,7 @@ docker cp moltbot:/home/moltbot/.clawdbot/clawdbot.json ./backup-config.json
 
 #### 2. **`.env`** — Variáveis de Ambiente (Secrets)
 
-**Localizaçêo:** `/caminho/do/repo/docker-moltbot/.env` (no host)
+**Localizaçêo:** `/caminho/do/repo/arckhe-docker-moltbot/.env` (no host)
 
 **Contém:**
 - `ANTHROPIC_API_KEY` — Chave de API Anthropic (Claude)
