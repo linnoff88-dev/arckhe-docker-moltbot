@@ -543,12 +543,12 @@ Turbine seu Moltbot com estas ferramentas adicionais:
 
 | Skill | Instalação | Finalidade |
 |-------|------------|------------|
-| [Remotion Skills](https://github.com/linnoff88-dev/remotion-skills) | Copiar para `.codex/skills/` | Criar vídeos programaticamente com React |
+| [Remotion Skills](https://github.com/linnoff88-dev/arckhe-remotion-skills) | Copiar para `.codex/skills/` | Criar vídeos programaticamente com React |
 
 ```bash
 # Instalar Remotion Skills para Codex
 docker exec moltbot bash -c '
-  git clone https://github.com/linnoff88-dev/remotion-skills.git /tmp/remotion-skills
+  git clone https://github.com/linnoff88-dev/arckhe-remotion-skills.git /tmp/remotion-skills
   mkdir -p .codex/skills
   cp -r /tmp/remotion-skills/skills/remotion .codex/skills/
 '
